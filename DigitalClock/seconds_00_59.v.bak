@@ -1,0 +1,30 @@
+module seconds_00_59 (
+    input        clk_1hz,
+    input        rst_n,
+    output [3:0] s1,
+    output [3:0] s10,
+    output       sec_carry
+);
+
+    wire c1;
+    wire c10;
+
+    bcd_counter_max #(.MAX(9)) u0 (
+        .clk   (clk_1hz),
+        .rst_n (rst_n),
+        .en    (1'b1),
+        .q     (s1),
+        .carry (c1)
+    );
+
+    bcd_counter_max #(.MAX(5)) u1 (
+        .clk   (clk_1hz),
+        .rst_n (rst_n),
+        .en    (c1),
+        .q     (s10),
+        .carry (c10)
+    );
+
+    assign sec_carry = c10;
+
+endmodule

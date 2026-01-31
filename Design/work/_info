@@ -1,0 +1,94 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/juson/Desktop/Digital/Design/and_gate
+vfull_adder_behav
+!s110 1762163124
+!i10b 1
+!s100 bF^[M@8RijgLNPM5L8Z763
+IDC@DMU;Y_e=j2ooIHV;zl3
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dC:/Users/juson/Desktop/Digital/Design
+w1762152953
+8C:/Users/juson/Desktop/Digital/Design/full_adder_behav.v
+FC:/Users/juson/Desktop/Digital/Design/full_adder_behav.v
+L0 3
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1762163124.000000
+!s107 C:/Users/juson/Desktop/Digital/Design/full_adder_behav.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/full_adder_behav.v|
+!i113 1
+Z3 o-work work
+Z4 tCvgOpt 0
+vrca4_assign_plus
+Z5 !s110 1762163125
+!i10b 1
+!s100 ^Yf`3<N_=L>mYQiA6TSg31
+IE>g8]R3TOPJ01RLLzZZ=C3
+R0
+R1
+w1762155159
+8C:/Users/juson/Desktop/Digital/Design/rca4_assign_plus.v
+FC:/Users/juson/Desktop/Digital/Design/rca4_assign_plus.v
+L0 3
+R2
+r1
+!s85 0
+31
+Z6 !s108 1762163125.000000
+!s107 C:/Users/juson/Desktop/Digital/Design/rca4_assign_plus.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/rca4_assign_plus.v|
+!i113 1
+R3
+R4
+vrca4_from_fa
+R5
+!i10b 1
+!s100 Ncc7FXc;EZV6od9I_2l@k1
+IP[X:DZZBaBOWZ4G4MAb^B0
+R0
+R1
+w1762153815
+8C:/Users/juson/Desktop/Digital/Design/rca4_from_fa.v
+FC:/Users/juson/Desktop/Digital/Design/rca4_from_fa.v
+L0 3
+R2
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/juson/Desktop/Digital/Design/rca4_from_fa.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/rca4_from_fa.v|
+!i113 1
+R3
+R4
+vtb_rca4_dual
+R5
+!i10b 1
+!s100 5FH^R<RK4CB1L_Xi@zKG72
+ITD?UYcKjM3;<`WW2GCTF91
+R0
+R1
+w1762155152
+8C:/Users/juson/Desktop/Digital/Design/tb_rca4_dual.v
+FC:/Users/juson/Desktop/Digital/Design/tb_rca4_dual.v
+L0 5
+R2
+r1
+!s85 0
+31
+R6
+!s107 C:/Users/juson/Desktop/Digital/Design/tb_rca4_dual.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/tb_rca4_dual.v|
+!i113 1
+R3
+R4

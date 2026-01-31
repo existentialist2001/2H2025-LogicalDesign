@@ -1,0 +1,185 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "seg_s1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_s10[6]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_m10[6]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[0]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[1]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[2]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[3]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[4]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[5]",
+					"strict" : false
+				},
+				{
+					"name" : "seg_h10[6]",
+					"strict" : false
+				},
+				{
+					"name" : "rst",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

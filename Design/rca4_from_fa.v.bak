@@ -1,0 +1,4 @@
+//rca4_from_full_adder
+
+module rca4_from_fa(x,y,c_in,sum,c_out);
+

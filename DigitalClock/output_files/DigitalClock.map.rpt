@@ -1,0 +1,479 @@
+Analysis & Synthesis report for DigitalClock
+Tue Dec 23 12:33:53 2025
+Quartus Prime Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. User-Specified and Inferred Latches
+  9. General Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Post-Synthesis Netlist Statistics for Top Partition
+ 12. Elapsed Time Per Partition
+ 13. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++-------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                  ;
++---------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status     ; Successful - Tue Dec 23 12:33:53 2025       ;
+; Quartus Prime Version           ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition ;
+; Revision Name                   ; DigitalClock                                ;
+; Top-level Entity Name           ; top_digital_clock                           ;
+; Family                          ; Cyclone V                                   ;
+; Logic utilization (in ALMs)     ; N/A                                         ;
+; Total registers                 ; 50                                          ;
+; Total pins                      ; 44                                          ;
+; Total virtual pins              ; 0                                           ;
+; Total block memory bits         ; 0                                           ;
+; Total DSP Blocks                ; 0                                           ;
+; Total HSSI RX PCSs              ; 0                                           ;
+; Total HSSI PMA RX Deserializers ; 0                                           ;
+; Total HSSI TX PCSs              ; 0                                           ;
+; Total HSSI PMA TX Serializers   ; 0                                           ;
+; Total PLLs                      ; 0                                           ;
+; Total DLLs                      ; 0                                           ;
++---------------------------------+---------------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                                             ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                                          ; Setting            ; Default Value      ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                                          ; 5CSXFC6D6F31C6     ;                    ;
+; Top-level entity name                                                           ; top_digital_clock  ; DigitalClock       ;
+; Family name                                                                     ; Cyclone V          ; Cyclone V          ;
+; Use smart compilation                                                           ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation                ; On                 ; On                 ;
+; Enable compact report table                                                     ; Off                ; Off                ;
+; Restructure Multiplexers                                                        ; Auto               ; Auto               ;
+; MLAB Add Timing Constraints For Mixed-Port Feed-Through Mode Setting Don't Care ; Off                ; Off                ;
+; Create Debugging Nodes for IP Cores                                             ; Off                ; Off                ;
+; Preserve fewer node names                                                       ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                                   ; Enable             ; Enable             ;
+; Verilog Version                                                                 ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                                    ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                                        ; Auto               ; Auto               ;
+; Safe State Machine                                                              ; Off                ; Off                ;
+; Extract Verilog State Machines                                                  ; On                 ; On                 ;
+; Extract VHDL State Machines                                                     ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                               ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                                      ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                                  ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                                         ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                                       ; On                 ; On                 ;
+; Parallel Synthesis                                                              ; On                 ; On                 ;
+; DSP Block Balancing                                                             ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                                              ; On                 ; On                 ;
+; Power-Up Don't Care                                                             ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                                    ; Off                ; Off                ;
+; Remove Duplicate Registers                                                      ; On                 ; On                 ;
+; Ignore CARRY Buffers                                                            ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                                          ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                                           ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                                       ; Off                ; Off                ;
+; Ignore LCELL Buffers                                                            ; Off                ; Off                ;
+; Ignore SOFT Buffers                                                             ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                                  ; Off                ; Off                ;
+; Optimization Technique                                                          ; Balanced           ; Balanced           ;
+; Carry Chain Length                                                              ; 70                 ; 70                 ;
+; Auto Carry Chains                                                               ; On                 ; On                 ;
+; Auto Open-Drain Pins                                                            ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                                           ; Off                ; Off                ;
+; Auto ROM Replacement                                                            ; On                 ; On                 ;
+; Auto RAM Replacement                                                            ; On                 ; On                 ;
+; Auto DSP Block Replacement                                                      ; On                 ; On                 ;
+; Auto Shift Register Replacement                                                 ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                                 ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                                   ; On                 ; On                 ;
+; Strict RAM Replacement                                                          ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                               ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                                          ; Off                ; Off                ;
+; Auto Resource Sharing                                                           ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                                              ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                                   ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing                             ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                               ; Off                ; Off                ;
+; Timing-Driven Synthesis                                                         ; On                 ; On                 ;
+; Report Parameter Settings                                                       ; On                 ; On                 ;
+; Report Source Assignments                                                       ; On                 ; On                 ;
+; Report Connectivity Checks                                                      ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                                              ; Off                ; Off                ;
+; Synchronization Register Chain Length                                           ; 3                  ; 3                  ;
+; Power Optimization During Synthesis                                             ; Normal compilation ; Normal compilation ;
+; HDL message level                                                               ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                                 ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report                        ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report                              ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report                       ; 100                ; 100                ;
+; Clock MUX Protection                                                            ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                                     ; Off                ; Off                ;
+; Block Design Naming                                                             ; Auto               ; Auto               ;
+; SDC constraint protection                                                       ; Off                ; Off                ;
+; Synthesis Effort                                                                ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal                    ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                                            ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                                              ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                                     ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                                          ; On                 ; On                 ;
+; Automatic Parallel Synthesis                                                    ; On                 ; On                 ;
+; Partial Reconfiguration Bitstream ID                                            ; Off                ; Off                ;
++---------------------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 4           ;
+; Maximum allowed            ; 2           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 2           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                  ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path                                    ; Library ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------+---------+
+; seconds_00_59.v                  ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v     ;         ;
+; clk_dll.v                        ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/clk_dll.v           ;         ;
+; seg7.v                           ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v              ;         ;
+; minutes_00_59.v                  ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v     ;         ;
+; hours_00_23.v                    ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v       ;         ;
+; top_digital_clock.v              ; yes             ; User Verilog HDL File  ; C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v ;         ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimate of Logic utilization (ALMs needed) ; 82        ;
+;                                             ;           ;
+; Combinational ALUT usage for logic          ; 155       ;
+;     -- 7 input functions                    ; 0         ;
+;     -- 6 input functions                    ; 8         ;
+;     -- 5 input functions                    ; 9         ;
+;     -- 4 input functions                    ; 39        ;
+;     -- <=3 input functions                  ; 99        ;
+;                                             ;           ;
+; Dedicated logic registers                   ; 50        ;
+;                                             ;           ;
+; I/O pins                                    ; 44        ;
+;                                             ;           ;
+; Total DSP Blocks                            ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; rst~input ;
+; Maximum fan-out                             ; 50        ;
+; Total fan-out                               ; 776       ;
+; Average fan-out                             ; 2.65      ;
++---------------------------------------------+-----------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                          ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+-------------------------------------+-------------------+--------------+
+; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                 ; Entity Name       ; Library Name ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+-------------------------------------+-------------------+--------------+
+; |top_digital_clock         ; 155 (0)             ; 50 (0)                    ; 0                 ; 0          ; 44   ; 0            ; |top_digital_clock                  ; top_digital_clock ; work         ;
+;    |clk_dll:u0|            ; 35 (35)             ; 26 (26)                   ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|clk_dll:u0       ; clk_dll           ; work         ;
+;    |hours_00_23:u3|        ; 11 (11)             ; 8 (8)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|hours_00_23:u3   ; hours_00_23       ; work         ;
+;    |minutes_00_59:u2|      ; 10 (10)             ; 8 (8)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|minutes_00_59:u2 ; minutes_00_59     ; work         ;
+;    |seconds_00_59:u1|      ; 10 (10)             ; 8 (8)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seconds_00_59:u1 ; seconds_00_59     ; work         ;
+;    |seg7:u4|               ; 15 (15)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u4          ; seg7              ; work         ;
+;    |seg7:u5|               ; 15 (15)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u5          ; seg7              ; work         ;
+;    |seg7:u6|               ; 15 (15)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u6          ; seg7              ; work         ;
+;    |seg7:u7|               ; 15 (15)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u7          ; seg7              ; work         ;
+;    |seg7:u8|               ; 15 (15)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u8          ; seg7              ; work         ;
+;    |seg7:u9|               ; 14 (14)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |top_digital_clock|seg7:u9          ; seg7              ; work         ;
++----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+-------------------------------------+-------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++----------------------------------------------------------------------------------------------------+
+; User-Specified and Inferred Latches                                                                ;
++-----------------------------------------------------+---------------------+------------------------+
+; Latch Name                                          ; Latch Enable Signal ; Free of Timing Hazards ;
++-----------------------------------------------------+---------------------+------------------------+
+; seg7:u4|seg[0]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[1]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[2]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[3]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[4]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[5]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u4|seg[6]                                      ; seg7:u4|Mux7        ; yes                    ;
+; seg7:u5|seg[0]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[1]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[2]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[3]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[4]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[5]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u5|seg[6]                                      ; seg7:u5|Mux7        ; yes                    ;
+; seg7:u6|seg[0]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[1]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[2]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[3]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[4]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[5]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u6|seg[6]                                      ; seg7:u6|Mux7        ; yes                    ;
+; seg7:u7|seg[0]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[1]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[2]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[3]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[4]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[5]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u7|seg[6]                                      ; seg7:u7|Mux7        ; yes                    ;
+; seg7:u8|seg[0]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[1]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[2]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[3]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[4]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[5]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u8|seg[6]                                      ; seg7:u8|Mux7        ; yes                    ;
+; seg7:u9|seg[0]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[1]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[2]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[3]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[4]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[5]                                      ; seg7:u9|Mux7        ; yes                    ;
+; seg7:u9|seg[6]                                      ; seg7:u9|Mux7        ; yes                    ;
+; Number of user-specified and inferred latches = 42  ;                     ;                        ;
++-----------------------------------------------------+---------------------+------------------------+
+Note: All latches listed above may not be present at the end of synthesis due to various synthesis optimizations.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 50    ;
+; Number of registers using Synchronous Clear  ; 25    ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 50    ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 6     ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |top_digital_clock|hours_00_23:u3|r_h10[0] ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; Yes        ; |top_digital_clock|hours_00_23:u3|r_h1[3]  ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; arriav_ff             ; 50                          ;
+;     CLR               ; 19                          ;
+;     CLR SCLR          ; 25                          ;
+;     ENA CLR           ; 6                           ;
+; arriav_lcell_comb     ; 155                         ;
+;     arith             ; 25                          ;
+;         1 data inputs ; 25                          ;
+;     normal            ; 130                         ;
+;         1 data inputs ; 5                           ;
+;         2 data inputs ; 1                           ;
+;         3 data inputs ; 68                          ;
+;         4 data inputs ; 39                          ;
+;         5 data inputs ; 9                           ;
+;         6 data inputs ; 8                           ;
+; boundary_port         ; 44                          ;
+;                       ;                             ;
+; Max LUT depth         ; 3.40                        ;
+; Average LUT depth     ; 1.94                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:01     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+    Info: Processing started: Tue Dec 23 12:33:28 2025
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DigitalClock -c DigitalClock
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 2 of the 2 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file seconds_00_59.v
+    Info (12023): Found entity 1: seconds_00_59 File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file clk_dll.v
+    Info (12023): Found entity 1: clk_dll File: C:/Users/juson/Desktop/Digital/DigitalClock/clk_dll.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file seg7.v
+    Info (12023): Found entity 1: seg7 File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file minutes_00_59.v
+    Info (12023): Found entity 1: minutes_00_59 File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file hours_00_23.v
+    Info (12023): Found entity 1: hours_00_23 File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file top_digital_clock.v
+    Info (12023): Found entity 1: top_digital_clock File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 1
+Info (12127): Elaborating entity "top_digital_clock" for the top level hierarchy
+Info (12128): Elaborating entity "clk_dll" for hierarchy "clk_dll:u0" File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 25
+Warning (10230): Verilog HDL assignment warning at clk_dll.v(19): truncated value with size 32 to match size of target (25) File: C:/Users/juson/Desktop/Digital/DigitalClock/clk_dll.v Line: 19
+Info (12128): Elaborating entity "seconds_00_59" for hierarchy "seconds_00_59:u1" File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 33
+Info (12128): Elaborating entity "minutes_00_59" for hierarchy "minutes_00_59:u2" File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 41
+Info (12128): Elaborating entity "hours_00_23" for hierarchy "hours_00_23:u3" File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 48
+Info (12128): Elaborating entity "seg7" for hierarchy "seg7:u4" File: C:/Users/juson/Desktop/Digital/DigitalClock/top_digital_clock.v Line: 49
+Warning (10270): Verilog HDL Case Statement warning at seg7.v(10): incomplete case statement has no default case item File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 10
+Warning (10240): Verilog HDL Always Construct warning at seg7.v(8): inferring latch(es) for variable "seg", which holds its previous value in one or more paths through the always construct File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[0]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[1]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[2]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[3]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[4]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[5]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Info (10041): Inferred latch for "seg[6]" at seg7.v(8) File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+Warning (13012): Latch seg7:u4|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u4|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u5|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal seconds_00_59:u1|r_s10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/seconds_00_59.v Line: 25
+Warning (13012): Latch seg7:u6|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u6|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u7|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal minutes_00_59:u2|r_m10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/minutes_00_59.v Line: 26
+Warning (13012): Latch seg7:u8|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u8|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h1[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[0] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[1] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[2] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[3] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[4] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[2] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[5] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Warning (13012): Latch seg7:u9|seg[6] has unsafe behavior File: C:/Users/juson/Desktop/Digital/DigitalClock/seg7.v Line: 8
+    Warning (13013): Ports D and ENA on the latch are fed by the same signal hours_00_23:u3|r_h10[1] File: C:/Users/juson/Desktop/Digital/DigitalClock/hours_00_23.v Line: 23
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 199 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 2 input pins
+    Info (21059): Implemented 42 output pins
+    Info (21061): Implemented 155 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 88 warnings
+    Info: Peak virtual memory: 4810 megabytes
+    Info: Processing ended: Tue Dec 23 12:33:53 2025
+    Info: Elapsed time: 00:00:25
+    Info: Total CPU time (on all processors): 00:00:42
+
+

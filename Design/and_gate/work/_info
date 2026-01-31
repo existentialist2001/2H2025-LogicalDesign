@@ -1,0 +1,136 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/18.1
+vand2
+Z0 !s110 1760488189
+!i10b 1
+!s100 a>Q8j;>OjU3e?H19=_XHZ3
+IQQP:FROQT26US]m5K9Wf62
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/juson/Desktop/Digital/Design/and_gate
+w1759905548
+8C:/Users/juson/Desktop/Digital/Design/and_gate/and2.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/and2.v
+L0 2
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1760488189.000000
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/and2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/and2.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vnand2
+R0
+!i10b 1
+!s100 IeSjl8a=2X]kGF0HdBzT01
+IP]Wd880QJm0^XXCHm7ZUz3
+R1
+R2
+w1760487818
+8C:/Users/juson/Desktop/Digital/Design/and_gate/nand2.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/nand2.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/nand2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/nand2.v|
+!i113 1
+R5
+R6
+vor2
+R0
+!i10b 1
+!s100 nRb7DC4`WohdeGAAjai_i2
+Io<]@RZYCOz=PWM4d4d0ZM0
+R1
+R2
+w1760487705
+8C:/Users/juson/Desktop/Digital/Design/and_gate/or2.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/or2.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/or2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/or2.v|
+!i113 1
+R5
+R6
+vtb_and2
+R0
+!i10b 1
+!s100 JSz@T=Tj_Z`J0B[Dh[eZV2
+I26ez2hkm_<GkK=Co9PBF12
+R1
+R2
+w1759907079
+8C:/Users/juson/Desktop/Digital/Design/and_gate/tb_and2.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/tb_and2.v
+L0 4
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/tb_and2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/tb_and2.v|
+!i113 1
+R5
+R6
+vtb_gate
+!s110 1760488687
+!i10b 1
+!s100 [7;KE_a5>5`DR2KNi0n0Q1
+IR2H0Ij4VBigiJSoL2Q2?N2
+R1
+R2
+w1760488685
+8C:/Users/juson/Desktop/Digital/Design/and_gate/tb_gate.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/tb_gate.v
+L0 3
+R3
+r1
+!s85 0
+31
+!s108 1760488687.000000
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/tb_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/tb_gate.v|
+!i113 1
+R5
+R6
+vxor2
+R0
+!i10b 1
+!s100 7X>kLN:GKbL2j^n<=82PK3
+IWBzWiD>3eKGlo<o;WU_YX2
+R1
+R2
+w1760487897
+8C:/Users/juson/Desktop/Digital/Design/and_gate/xor2.v
+FC:/Users/juson/Desktop/Digital/Design/and_gate/xor2.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/juson/Desktop/Digital/Design/and_gate/xor2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/juson/Desktop/Digital/Design/and_gate/xor2.v|
+!i113 1
+R5
+R6

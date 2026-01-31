@@ -1,0 +1,485 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 85C Model Setup 'seconds_00_59:u1|r_s10[0]'
+Slack : -7.176
+TNS   : -48.792
+
+Type  : Slow 1100mV 85C Model Setup 'seconds_00_59:u1|r_s10[1]'
+Slack : -6.578
+TNS   : -66.351
+
+Type  : Slow 1100mV 85C Model Setup 'minutes_00_59:u2|r_m10[1]'
+Slack : -6.044
+TNS   : -62.258
+
+Type  : Slow 1100mV 85C Model Setup 'seconds_00_59:u1|r_s1[1]'
+Slack : -5.704
+TNS   : -58.370
+
+Type  : Slow 1100mV 85C Model Setup 'minutes_00_59:u2|r_m1[1]'
+Slack : -5.613
+TNS   : -60.521
+
+Type  : Slow 1100mV 85C Model Setup 'clk'
+Slack : -5.263
+TNS   : -98.604
+
+Type  : Slow 1100mV 85C Model Setup 'minutes_00_59:u2|r_m10[0]'
+Slack : -5.178
+TNS   : -30.081
+
+Type  : Slow 1100mV 85C Model Setup 'hours_00_23:u3|r_h1[1]'
+Slack : -4.328
+TNS   : -27.053
+
+Type  : Slow 1100mV 85C Model Setup 'hours_00_23:u3|r_h10[1]'
+Slack : -4.280
+TNS   : -26.883
+
+Type  : Slow 1100mV 85C Model Setup 'clk_dll:u0|out_clk'
+Slack : -3.886
+TNS   : -20.182
+
+Type  : Slow 1100mV 85C Model Hold 'seconds_00_59:u1|r_s1[1]'
+Slack : -1.981
+TNS   : -3.916
+
+Type  : Slow 1100mV 85C Model Hold 'minutes_00_59:u2|r_m1[1]'
+Slack : -1.569
+TNS   : -4.613
+
+Type  : Slow 1100mV 85C Model Hold 'minutes_00_59:u2|r_m10[1]'
+Slack : -1.362
+TNS   : -3.897
+
+Type  : Slow 1100mV 85C Model Hold 'minutes_00_59:u2|r_m10[0]'
+Slack : -1.358
+TNS   : -3.991
+
+Type  : Slow 1100mV 85C Model Hold 'seconds_00_59:u1|r_s10[1]'
+Slack : -1.318
+TNS   : -2.436
+
+Type  : Slow 1100mV 85C Model Hold 'seconds_00_59:u1|r_s10[0]'
+Slack : -1.213
+TNS   : -1.213
+
+Type  : Slow 1100mV 85C Model Hold 'clk_dll:u0|out_clk'
+Slack : -0.836
+TNS   : -2.507
+
+Type  : Slow 1100mV 85C Model Hold 'hours_00_23:u3|r_h1[1]'
+Slack : 0.005
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'hours_00_23:u3|r_h10[1]'
+Slack : 0.110
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Hold 'clk'
+Slack : 0.459
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : -0.454
+TNS   : -19.034
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s1[1]'
+Slack : -0.394
+TNS   : -5.848
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'clk_dll:u0|out_clk'
+Slack : -0.394
+TNS   : -5.674
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[1]'
+Slack : -0.394
+TNS   : -5.312
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.394
+TNS   : -4.996
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[0]'
+Slack : -0.394
+TNS   : -4.856
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[1]'
+Slack : -0.394
+TNS   : -4.524
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m1[1]'
+Slack : -0.394
+TNS   : -4.380
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'hours_00_23:u3|r_h10[1]'
+Slack : 0.345
+TNS   : 0.000
+
+Type  : Slow 1100mV 85C Model Minimum Pulse Width 'hours_00_23:u3|r_h1[1]'
+Slack : 0.348
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Setup 'seconds_00_59:u1|r_s10[0]'
+Slack : -6.887
+TNS   : -47.240
+
+Type  : Slow 1100mV 0C Model Setup 'seconds_00_59:u1|r_s10[1]'
+Slack : -6.302
+TNS   : -64.044
+
+Type  : Slow 1100mV 0C Model Setup 'minutes_00_59:u2|r_m10[1]'
+Slack : -5.937
+TNS   : -61.287
+
+Type  : Slow 1100mV 0C Model Setup 'minutes_00_59:u2|r_m1[1]'
+Slack : -5.477
+TNS   : -59.502
+
+Type  : Slow 1100mV 0C Model Setup 'seconds_00_59:u1|r_s1[1]'
+Slack : -5.422
+TNS   : -55.828
+
+Type  : Slow 1100mV 0C Model Setup 'clk'
+Slack : -5.364
+TNS   : -96.720
+
+Type  : Slow 1100mV 0C Model Setup 'minutes_00_59:u2|r_m10[0]'
+Slack : -5.041
+TNS   : -29.683
+
+Type  : Slow 1100mV 0C Model Setup 'hours_00_23:u3|r_h1[1]'
+Slack : -4.201
+TNS   : -26.390
+
+Type  : Slow 1100mV 0C Model Setup 'hours_00_23:u3|r_h10[1]'
+Slack : -4.136
+TNS   : -25.943
+
+Type  : Slow 1100mV 0C Model Setup 'clk_dll:u0|out_clk'
+Slack : -3.756
+TNS   : -19.831
+
+Type  : Slow 1100mV 0C Model Hold 'seconds_00_59:u1|r_s1[1]'
+Slack : -1.946
+TNS   : -4.261
+
+Type  : Slow 1100mV 0C Model Hold 'minutes_00_59:u2|r_m1[1]'
+Slack : -1.511
+TNS   : -4.467
+
+Type  : Slow 1100mV 0C Model Hold 'minutes_00_59:u2|r_m10[0]'
+Slack : -1.279
+TNS   : -3.744
+
+Type  : Slow 1100mV 0C Model Hold 'seconds_00_59:u1|r_s10[1]'
+Slack : -1.274
+TNS   : -2.657
+
+Type  : Slow 1100mV 0C Model Hold 'minutes_00_59:u2|r_m10[1]'
+Slack : -1.249
+TNS   : -3.548
+
+Type  : Slow 1100mV 0C Model Hold 'seconds_00_59:u1|r_s10[0]'
+Slack : -1.142
+TNS   : -1.142
+
+Type  : Slow 1100mV 0C Model Hold 'clk_dll:u0|out_clk'
+Slack : -0.761
+TNS   : -2.283
+
+Type  : Slow 1100mV 0C Model Hold 'hours_00_23:u3|r_h1[1]'
+Slack : -0.051
+TNS   : -0.051
+
+Type  : Slow 1100mV 0C Model Hold 'hours_00_23:u3|r_h10[1]'
+Slack : 0.024
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Hold 'clk'
+Slack : 0.456
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : -0.464
+TNS   : -20.498
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s1[1]'
+Slack : -0.394
+TNS   : -5.840
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'clk_dll:u0|out_clk'
+Slack : -0.394
+TNS   : -5.482
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[1]'
+Slack : -0.394
+TNS   : -5.352
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.394
+TNS   : -4.952
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[0]'
+Slack : -0.394
+TNS   : -4.680
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[1]'
+Slack : -0.394
+TNS   : -4.672
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m1[1]'
+Slack : -0.394
+TNS   : -4.580
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'hours_00_23:u3|r_h10[1]'
+Slack : 0.313
+TNS   : 0.000
+
+Type  : Slow 1100mV 0C Model Minimum Pulse Width 'hours_00_23:u3|r_h1[1]'
+Slack : 0.370
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Setup 'seconds_00_59:u1|r_s10[0]'
+Slack : -4.594
+TNS   : -30.579
+
+Type  : Fast 1100mV 85C Model Setup 'seconds_00_59:u1|r_s10[1]'
+Slack : -4.094
+TNS   : -38.181
+
+Type  : Fast 1100mV 85C Model Setup 'seconds_00_59:u1|r_s1[1]'
+Slack : -3.802
+TNS   : -35.467
+
+Type  : Fast 1100mV 85C Model Setup 'minutes_00_59:u2|r_m10[1]'
+Slack : -3.509
+TNS   : -35.546
+
+Type  : Fast 1100mV 85C Model Setup 'clk'
+Slack : -3.417
+TNS   : -45.559
+
+Type  : Fast 1100mV 85C Model Setup 'minutes_00_59:u2|r_m10[0]'
+Slack : -3.213
+TNS   : -17.613
+
+Type  : Fast 1100mV 85C Model Setup 'minutes_00_59:u2|r_m1[1]'
+Slack : -3.197
+TNS   : -34.421
+
+Type  : Fast 1100mV 85C Model Setup 'hours_00_23:u3|r_h10[1]'
+Slack : -2.389
+TNS   : -14.493
+
+Type  : Fast 1100mV 85C Model Setup 'hours_00_23:u3|r_h1[1]'
+Slack : -2.357
+TNS   : -14.496
+
+Type  : Fast 1100mV 85C Model Setup 'clk_dll:u0|out_clk'
+Slack : -2.285
+TNS   : -11.154
+
+Type  : Fast 1100mV 85C Model Hold 'seconds_00_59:u1|r_s1[1]'
+Slack : -1.243
+TNS   : -2.159
+
+Type  : Fast 1100mV 85C Model Hold 'minutes_00_59:u2|r_m1[1]'
+Slack : -0.951
+TNS   : -2.795
+
+Type  : Fast 1100mV 85C Model Hold 'seconds_00_59:u1|r_s10[1]'
+Slack : -0.901
+TNS   : -2.029
+
+Type  : Fast 1100mV 85C Model Hold 'minutes_00_59:u2|r_m10[1]'
+Slack : -0.891
+TNS   : -2.581
+
+Type  : Fast 1100mV 85C Model Hold 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.858
+TNS   : -2.611
+
+Type  : Fast 1100mV 85C Model Hold 'seconds_00_59:u1|r_s10[0]'
+Slack : -0.831
+TNS   : -0.831
+
+Type  : Fast 1100mV 85C Model Hold 'clk_dll:u0|out_clk'
+Slack : -0.821
+TNS   : -2.461
+
+Type  : Fast 1100mV 85C Model Hold 'hours_00_23:u3|r_h1[1]'
+Slack : 0.096
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'hours_00_23:u3|r_h10[1]'
+Slack : 0.137
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Hold 'clk'
+Slack : 0.249
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk'
+Slack : -0.474
+TNS   : -3.581
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'clk_dll:u0|out_clk'
+Slack : -0.082
+TNS   : -0.625
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s1[1]'
+Slack : -0.060
+TNS   : -0.465
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.032
+TNS   : -0.126
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[1]'
+Slack : -0.009
+TNS   : -0.057
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[0]'
+Slack : 0.014
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m1[1]'
+Slack : 0.042
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[1]'
+Slack : 0.083
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'hours_00_23:u3|r_h10[1]'
+Slack : 0.393
+TNS   : 0.000
+
+Type  : Fast 1100mV 85C Model Minimum Pulse Width 'hours_00_23:u3|r_h1[1]'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Setup 'seconds_00_59:u1|r_s10[0]'
+Slack : -4.043
+TNS   : -27.211
+
+Type  : Fast 1100mV 0C Model Setup 'seconds_00_59:u1|r_s10[1]'
+Slack : -3.580
+TNS   : -33.542
+
+Type  : Fast 1100mV 0C Model Setup 'seconds_00_59:u1|r_s1[1]'
+Slack : -3.305
+TNS   : -30.886
+
+Type  : Fast 1100mV 0C Model Setup 'minutes_00_59:u2|r_m10[1]'
+Slack : -3.162
+TNS   : -32.229
+
+Type  : Fast 1100mV 0C Model Setup 'minutes_00_59:u2|r_m1[1]'
+Slack : -2.882
+TNS   : -31.199
+
+Type  : Fast 1100mV 0C Model Setup 'minutes_00_59:u2|r_m10[0]'
+Slack : -2.876
+TNS   : -15.943
+
+Type  : Fast 1100mV 0C Model Setup 'clk'
+Slack : -2.858
+TNS   : -39.217
+
+Type  : Fast 1100mV 0C Model Setup 'hours_00_23:u3|r_h10[1]'
+Slack : -2.134
+TNS   : -12.984
+
+Type  : Fast 1100mV 0C Model Setup 'hours_00_23:u3|r_h1[1]'
+Slack : -2.126
+TNS   : -13.096
+
+Type  : Fast 1100mV 0C Model Setup 'clk_dll:u0|out_clk'
+Slack : -1.984
+TNS   : -9.880
+
+Type  : Fast 1100mV 0C Model Hold 'seconds_00_59:u1|r_s1[1]'
+Slack : -1.169
+TNS   : -2.423
+
+Type  : Fast 1100mV 0C Model Hold 'minutes_00_59:u2|r_m1[1]'
+Slack : -0.891
+TNS   : -2.696
+
+Type  : Fast 1100mV 0C Model Hold 'seconds_00_59:u1|r_s10[1]'
+Slack : -0.847
+TNS   : -2.132
+
+Type  : Fast 1100mV 0C Model Hold 'minutes_00_59:u2|r_m10[1]'
+Slack : -0.814
+TNS   : -2.357
+
+Type  : Fast 1100mV 0C Model Hold 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.803
+TNS   : -2.448
+
+Type  : Fast 1100mV 0C Model Hold 'seconds_00_59:u1|r_s10[0]'
+Slack : -0.776
+TNS   : -0.776
+
+Type  : Fast 1100mV 0C Model Hold 'clk_dll:u0|out_clk'
+Slack : -0.753
+TNS   : -2.258
+
+Type  : Fast 1100mV 0C Model Hold 'hours_00_23:u3|r_h1[1]'
+Slack : 0.062
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'hours_00_23:u3|r_h10[1]'
+Slack : 0.096
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Hold 'clk'
+Slack : 0.236
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk'
+Slack : -0.469
+TNS   : -3.597
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s1[1]'
+Slack : -0.027
+TNS   : -0.210
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'clk_dll:u0|out_clk'
+Slack : -0.024
+TNS   : -0.171
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[0]'
+Slack : -0.001
+TNS   : -0.002
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[1]'
+Slack : 0.020
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m1[1]'
+Slack : 0.050
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'seconds_00_59:u1|r_s10[0]'
+Slack : 0.052
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'minutes_00_59:u2|r_m10[1]'
+Slack : 0.089
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'hours_00_23:u3|r_h10[1]'
+Slack : 0.393
+TNS   : 0.000
+
+Type  : Fast 1100mV 0C Model Minimum Pulse Width 'hours_00_23:u3|r_h1[1]'
+Slack : 0.445
+TNS   : 0.000
+
+------------------------------------------------------------
